@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="">
+        <meta name="keywords" content="">
+		
+        <title>Documentation</title>
+
+        <!-- Style CSS -->
+        <link href="css/style.css" rel="stylesheet">
+
+        <!-- Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inconsolata:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"> 
+		
+		<link rel="icon" type="image/png" href="images/favicon.png">
+    </head>
+
+    <body data-spy="scroll" data-target=".sidebar" data-offset="200">
+        <!-- Sidebar -->
+        <aside class="sidebar sidebar-boxed sidebar-dark"> 
+        	<div class="l-top-logo"><img src="images/logo-dark.png" alt=""></div> 
+            <ul class="nav sidenav dropable">
+                           
+                <li><a href="#introduction">Template Features</a></li>
+                <li><a href="#getting_started" title="Getting Started">Folders in Zip file</a></li>
+                <li><a href="#head_css_structure" title="HEAD CSS Structure">HEAD CSS Structure</a></li>
+                <li><a href="#javascript_structure" title="Javascript Structure">Javascript Structure</a></li>
+                <li><a href="#html_structure" title="HTML Structure">HTML Structure</a></li>
+                <li><a href="#Features" title="Features">Features</a></li>
+                <li><a href="#colorskin" title="colorskin">Color Skin</a></li>
+                <li><a href="#contact_form" title="Contact Form">Contact Form</a></li>
+                <li><a href="#slider-edit" title="Owl Carousel Edit Option">Owl Carousel Edit</a></li>
+                <li><a href="#preloader-hide" title="How to edit/off Preloader">Preloader</a></li>
+                <li><a href="#credits" title="Credits">Credits</a></li>
+                <li><a href="#supports" title="Support">Support</a></li> 
+           
+            </ul>
+        </aside>
+        <!-- END Sidebar -->
+        
+        <main class="container-fluid"> 
+            <!-- Main content -->
+            <article class="main-content" role="main">
+            
+                         
+            
+            	<!--Template Features:-->
+                <section id="introduction">
+                    <div class="page-header">
+                        <h4>Template Features</h4>
+                    </div>
+                    <ul>
+                        <li>Unique Home Pages</li>
+                        <li>Easy to customize</li>
+                        <li>HTML5 & CSS3</li>
+                        <li>Clean & Simple Design</li>
+                        <li>Fully Responsive Layout</li>
+                        <li>Crossbrowser Compatible</li>
+                        <li>W3 Valid</li>
+                        <li>FlatIcons and Fontawesome icons</li>
+                        <li>Powered with Bootstrap</li>
+                        <li>Working Contact Form</li>
+                    </ul>
+                </section>
+               
+               <!--Folders in Zip File-->
+                <section id="getting_started">
+                    <div class="page-header">
+                        <h4>Folders in Zip File</h4>
+                    </div>
+                    <ol>
+                        <li><strong>css</strong> — folder with CSS files.</li>
+                        <li><strong>fonts</strong> — folder with fonts files.</li>
+                        <li><strong>images</strong> — folder with images files.</li>
+                        <li><strong>js</strong> — folder with Javascript files.</li>
+                        <li><strong>plugins</strong> — folder with Revolution slider files.</li>
+                        <li><strong>phpmailer</strong> — folder for contact form.</li>
+                    </ol>
+
+                    <h6 style="margin-top: 20px;"><strong>HTML Files:</strong></h6>
+                    <ol>
+                        <li><span>about-1.html</span><strong> — About 1 page</strong></li>
+                        <li><span>blog-grid.html</span><strong> — Blog grid page</strong></li>
+                        <li><span>blog-list.html</span><strong> — Blog list page</strong></li>
+                        <li><span>blog-post.html</span><strong> — Blog Detail page</strong></li>
+                        <li><span>blog-list.html</span><strong> — Blog post right sidebar page</strong></li>   
+                        <li><span>contact.html</span><strong> — Contact page</strong></li> 
+                        <li><span>error-404.html</span><strong> — Error Page</strong></li>
+                        <li><span>faq-1.html</span><strong> — FAQ Page</strong></li>
+                        <li><span>icon-font.html</span><strong> — Icons page</strong></li>
+                        <li><span>index.html</span><strong> — Home page 1</strong></li>
+                        <li><span>index-2.html</span><strong> — Home page 2</strong></li>
+                        <li><span>index-3.html</span><strong> — Home page 3</strong></li>
+                        <li><span>index-4.html</span><strong> — Home page 4</strong></li>
+                        <li><strong>There are many other html pages...</strong></li>
+                                            
+					</ol>
+
+                </section>
+               
+               <!--HEAD CSS Structure--> 
+                <section id="head_css_structure">
+                    <div class="page-header">
+                        <h4>HEAD CSS Structure</h4>
+                    </div>
+                    <p>Followings are the <strong>css</strong> files which loaded inside the <strong>Head Section</strong>:</p>
+<pre class="line-numbers">
+<code class="language-markup">
+    &#x3C;head&#x3E;
+
+    &#x9;&#x3C;!-- META --&#x3E;
+        &#x3C;meta charset=&#x22;utf-8&#x22;&#x3E;
+        &#x3C;meta http-equiv=&#x22;X-UA-Compatible&#x22; content=&#x22;IE=edge&#x22;&#x3E;
+        &#x3C;meta name=&#x22;keywords&#x22; content=&#x22;&#x22; /&#x3E;
+        &#x3C;meta name=&#x22;author&#x22; content=&#x22;&#x22; /&#x3E;
+        &#x3C;meta name=&#x22;robots&#x22; content=&#x22;&#x22; /&#x3E;    
+        &#x3C;meta name=&#x22;description&#x22; content=&#x22;&#x22; /&#x3E;
+        
+        &#x3C;!-- FAVICONS ICON --&#x3E;
+        &#x3C;link rel=&#x22;icon&#x22; href=&#x22;images/favicon.ico&#x22; type=&#x22;image/x-icon&#x22; /&#x3E;
+        &#x3C;link rel=&#x22;shortcut icon&#x22; type=&#x22;image/x-icon&#x22; href=&#x22;images/favicon.png&#x22; /&#x3E;
+        
+        &#x3C;!-- PAGE TITLE HERE --&#x3E;
+        &#x3C;title&#x3E;Shapen Template | Home Page Style 1&#x3C;/title&#x3E;
+        
+        &#x3C;!-- MOBILE SPECIFIC --&#x3E;
+        &#x3C;meta name=&#x22;viewport&#x22; content=&#x22;width=device-width, initial-scale=1&#x22;&#x3E;
+        
+        &#x3C;!-- BOOTSTRAP STYLE SHEET --&#x3E;
+        &#x3C;link rel=&#x22;stylesheet&#x22; type=&#x22;text/css&#x22; href=&#x22;css/bootstrap.min.css&#x22;&#x3E;
+        &#x3C;!-- FONTAWESOME STYLE SHEET --&#x3E;
+        &#x3C;link rel=&#x22;stylesheet&#x22; type=&#x22;text/css&#x22; href=&#x22;css/fontawesome/css/font-awesome.min.css&#x22; /&#x3E;
+        &#x3C;!-- OWL CAROUSEL STYLE SHEET --&#x3E;
+        &#x3C;link rel=&#x22;stylesheet&#x22; type=&#x22;text/css&#x22; href=&#x22;css/owl.carousel.min.css&#x22;&#x3E;
+        &#x3C;!-- MAGNIFIC POPUP STYLE SHEET --&#x3E;
+        &#x3C;link rel=&#x22;stylesheet&#x22; type=&#x22;text/css&#x22; href=&#x22;css/magnific-popup.min.css&#x22;&#x3E;
+        &#x3C;!-- LOADER STYLE SHEET --&#x3E;
+        &#x3C;link rel=&#x22;stylesheet&#x22; type=&#x22;text/css&#x22; href=&#x22;css/loader.min.css&#x22;&#x3E; 
+        &#x3C;!-- FLATICON STYLE SHEET --&#x3E;
+        &#x3C;link rel=&#x22;stylesheet&#x22; type=&#x22;text/css&#x22; href=&#x22;css/flaticon.min.css&#x22;&#x3E;&#x9;
+        &#x3C;!-- MAIN STYLE SHEET --&#x3E;
+        &#x3C;link rel=&#x22;stylesheet&#x22; type=&#x22;text/css&#x22; href=&#x22;css/style.css&#x22;&#x3E;
+        &#x3C;!-- Color Theme Change Css --&#x3E;
+        &#x3C;link rel=&#x22;stylesheet&#x22; class=&#x22;skin&#x22; type=&#x22;text/css&#x22; href=&#x22;css/skin/skin-1.css&#x22;&#x3E;  
+        &#x3C;!-- Side Switcher Css--&#x3E;
+        &#x3C;link rel=&#x22;stylesheet&#x22; type=&#x22;text/css&#x22; href=&#x22;css/switcher.css&#x22;&#x3E;     
+    
+        &#x3C;!-- REVOLUTION SLIDER CSS --&#x3E;
+        &#x3C;link rel=&#x22;stylesheet&#x22; type=&#x22;text/css&#x22; href=&#x22;plugins/revolution/revolution/css/settings.css&#x22;&#x3E;
+        &#x3C;!-- REVOLUTION NAVIGATION STYLE --&#x3E;
+        &#x3C;link rel=&#x22;stylesheet&#x22; type=&#x22;text/css&#x22; href=&#x22;plugins/revolution/revolution/css/navigation.css&#x22;&#x3E;
+        
+        &#x3C;!-- Google Fonts --&#x3E;
+        &#x3C;link href=&#x22;https://fonts.googleapis.com/css?family=Roboto:100,100i,300,300i,400,400i,500,500i,700,700i,900,900i&#x22; rel=&#x22;stylesheet&#x22;&#x3E;  
+    &#x9;&#x3C;link href=&#x22;https://fonts.googleapis.com/css?family=Poppins:200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i&#x22; rel=&#x22;stylesheet&#x22;&#x3E;
+    
+    &#x3C;/head&#x3E;
+</code>
+</pre>
+                </section>
+                
+
+				
+				<!--Javascript Structure--> 
+                <section id="javascript_structure">
+                    <div class="page-header">
+                        <h4>Javascript Structure</h4>
+                    </div>
+                    <p>Followings are the <strong>JS</strong> files which loaded before the end of <strong>HEAD or BODY Section:</strong>.</p>
+<pre class="line-numbers">
+<code class="language-markup">
+    &#x3C;!-- JAVASCRIPT  FILES ========================================= --&#x3E; 
+    &#x3C;script src=&#x22;js/jquery-3.6.1.min.js&#x22;&#x3E;&#x3C;/script&#x3E;&#x3C;!-- JQUERY.MIN JS --&#x3E;
+    &#x3C;script src=&#x22;js/bootstrap.min.js&#x22;&#x3E;&#x3C;/script&#x3E;&#x3C;!-- BOOTSTRAP.MIN JS --&#x3E;
+    &#x3C;script src=&#x22;js/popper.min.js&#x22;&#x3E;&#x3C;/script&#x3E;&#x3C;!-- POPPER.MIN JS --&#x3E;
+    &#x3C;script src=&#x22;js/magnific-popup.min.js&#x22;&#x3E;&#x3C;/script&#x3E;&#x3C;!-- MAGNIFIC-POPUP JS --&#x3E;
+    &#x3C;script src=&#x22;js/waypoints.min.js&#x22;&#x3E;&#x3C;/script&#x3E;&#x3C;!-- WAYPOINTS JS --&#x3E;
+    &#x3C;script src=&#x22;js/counterup.min.js&#x22;&#x3E;&#x3C;/script&#x3E;&#x3C;!-- COUNTERUP JS --&#x3E;
+    &#x3C;script src=&#x22;js/waypoints-sticky.min.js&#x22;&#x3E;&#x3C;/script&#x3E;&#x3C;!-- COUNTERUP JS --&#x3E;
+    &#x3C;script src=&#x22;js/isotope.pkgd.min.js&#x22;&#x3E;&#x3C;/script&#x3E;&#x3C;!-- MASONRY  --&#x3E;
+    &#x3C;script src=&#x22;js/imagesloaded.pkgd.min.js&#x22;&#x3E;&#x3C;/script&#x3E;&#x3C;!-- MASONRY  --&#x3E;
+    &#x3C;script src=&#x22;js/owl.carousel.min.js&#x22;&#x3E;&#x3C;/script&#x3E;&#x3C;!-- OWL  SLIDER  --&#x3E;
+    &#x3C;script src=&#x22;js/jquery.owl-filter.js&#x22;&#x3E;&#x3C;/script&#x3E;
+    &#x3C;script src=&#x22;js/custom.js&#x22;&#x3E;&#x3C;/script&#x3E;&#x3C;!-- CUSTOM FUCTIONS  --&#x3E;
+    &#x3C;script src=&#x22;js/shortcode.js&#x22;&#x3E;&#x3C;/script&#x3E;&#x3C;!-- SHORTCODE FUCTIONS  --&#x3E;
+    &#x3C;script src=&#x22;js/jquery.bgscroll.js&#x22;&#x3E;&#x3C;/script&#x3E;&#x3C;!-- BACKGROUND SCROLL --&#x3E;
+    &#x3C;script src=&#x22;js/switcher.js&#x22;&#x3E;&#x3C;/script&#x3E;
+    &#x3C;!-- SWITCHER FUCTIONS  --&#x3E;
+    &#x3C;!-- REVOLUTION JS FILES --&#x3E;
+    
+    &#x3C;script  src=&#x22;plugins/revolution/revolution/js/jquery.themepunch.tools.min.js&#x22;&#x3E;&#x3C;/script&#x3E;
+    &#x3C;script  src=&#x22;plugins/revolution/revolution/js/jquery.themepunch.revolution.min.js&#x22;&#x3E;&#x3C;/script&#x3E;
+    
+    &#x3C;!-- SLIDER REVOLUTION 5.0 EXTENSIONS  (Load Extensions only on Local File Systems !  The following part can be removed on Server for On Demand Loading) --&#x3E;&#x9;
+    &#x3C;script  src=&#x22;plugins/revolution/revolution/js/extensions/revolution-plugin.js&#x22;&#x3E;&#x3C;/script&#x3E;
+    
+    &#x3C;!-- REVOLUTION SLIDER SCRIPT FILES --&#x3E;
+    &#x3C;script  src=&#x22;js/rev-script-1.js&#x22;&#x3E;&#x3C;/script&#x3E;
+</code>
+</pre>
+                </section>
+				
+				<!--HTML Structure-->                 
+                <section id="html_structure">
+                    <div class="page-header">
+                        <h4>HTML Structure</h4>
+                    </div>
+
+<pre class="line-numbers">
+<code class="language-markup">
+    &#x3C;!-- OUR SPECIALLIZATION START --&#x3E;
+    &#x3C;div class=&#x22;section-full mobile-page-padding our-speci_wrap bg-white  p-t80 p-b30 bg-repeat square_shape1&#x22; style=&#x22;background-image:url(images/background/bg-5.png);&#x22;&#x3E;
+&#x9;&#x9;&#x9;&#x9;&#x3C;div class=&#x22;container&#x22;&#x3E;
+            &#x3C;!-- IMAGE CAROUSEL START --&#x3E;
+            &#x3C;div class=&#x22;section-content&#x22;&#x3E;
+                &#x3C;div class=&#x22;row&#x22;&#x3E;
+                &#x9;&#x3C;div class=&#x22;col-xl-3 col-lg-4 col-md-6  m-b30&#x22;&#x3E;
+                        &#x3C;div class=&#x22;image-effect-one hover-shadow&#x22;&#x3E;
+                            &#x3C;img src=&#x22;images/pic1.jpg&#x22; alt=&#x22;&#x22; /&#x3E;
+                            &#x3C;div class=&#x22;figcaption&#x22;&#x3E;
+                                &#x3C;h4&#x3E;Construction&#x3C;/h4&#x3E;
+                                &#x3C;p&#x3E;Engineering your dreams with us.&#x3C;/p&#x3E;
+                                &#x3C;a href=&#x22;project-detail.html&#x22;&#x3E;&#x3C;i class=&#x22;link-plus site-bg-primary&#x22;&#x3E;&#x3C;/i&#x3E;&#x3C;/a&#x3E;
+                            &#x3C;/div&#x3E;
+                        &#x3C;/div&#x3E;
+                    &#x3C;/div&#x3E;
+                &#x9;&#x3C;div class=&#x22;col-xl-3 col-lg-4 col-md-6 m-b30&#x22;&#x3E;
+                        &#x3C;div class=&#x22;image-effect-one hover-shadow&#x22;&#x3E;
+                            &#x3C;img src=&#x22;images/pic2.jpg&#x22; alt=&#x22;&#x22; /&#x3E;
+                            &#x3C;div class=&#x22;figcaption&#x22;&#x3E;
+                                &#x3C;h4&#x3E;Architecture&#x3C;/h4&#x3E;
+                                &#x3C;p&#x3E;Life is Architecture.&#x3C;/p&#x3E;
+                                &#x3C;a href=&#x22;project-detail.html&#x22;&#x3E;&#x3C;i class=&#x22;link-plus site-bg-primary&#x22;&#x3E;&#x3C;/i&#x3E;&#x3C;/a&#x3E;
+                            &#x3C;/div&#x3E;
+                        &#x3C;/div&#x3E;                                                            
+                    &#x3C;/div&#x3E;
+                &#x9;&#x3C;div class=&#x22;col-xl-3 col-lg-4 col-md-6 m-b30&#x22;&#x3E;
+                        &#x3C;div class=&#x22;image-effect-one hover-shadow&#x22;&#x3E;
+                            &#x3C;img src=&#x22;images/pic3.jpg&#x22; alt=&#x22;&#x22; /&#x3E;
+                            &#x3C;div class=&#x22;figcaption site-bg-dark&#x22;&#x3E;
+                                &#x3C;h4&#x3E;Renovation&#x3C;/h4&#x3E;
+                                &#x3C;p&#x3E;Dazzling Design&#x3C;/p&#x3E;
+                                 &#x3C;a href=&#x22;project-detail.html&#x22;&#x3E;&#x3C;i class=&#x22;link-plus site-bg-primary&#x22;&#x3E;&#x3C;/i&#x3E;&#x3C;/a&#x3E;
+                            &#x3C;/div&#x3E;
+                        &#x3C;/div&#x3E;
+                    &#x3C;/div&#x3E;
+                &#x9;&#x3C;div class=&#x22;col-xl-3 col-lg-12 col-md-6 m-b30&#x22;&#x3E;
+                        &#x3C;div class=&#x22;mt-box our-speciallization-content&#x22;&#x3E;
+                        &#x9;&#x3C;h3 class=&#x22;m-t0&#x22;&#x3E;&#x3C;span class=&#x22;font-weight-100&#x22;&#x3E;Building&#x3C;/span&#x3E; &#x3C;br&#x3E;It better in concrete.&#x3C;/h3&#x3E;
+                            &#x3C;p&#x3E;When it comes to your house, don&#x2019;t mess with the rest, trust the best. Making your vision come true, that is what we do.&#x3C;/p&#x3E;
+                            &#x3C;a href=&#x22;about-1.html&#x22; class=&#x22;site-button btn-effect&#x22;&#x3E;View All&#x3C;/a&#x3E;
+                        &#x3C;/div&#x3E; 
+                    &#x3C;/div&#x3E;                            
+                &#x3C;/div&#x3E;
+            &#x3C;/div&#x3E;
+        &#x3C;/div&#x3E;
+        &#x3C;div class=&#x22;hilite-title text-right p-r50 text-uppercase text-pop-up-top&#x22;&#x3E;
+            &#x3C;strong&#x3E;Welcome&#x3C;/strong&#x3E;
+        &#x3C;/div&#x3E;                
+     &#x3C;/div&#x3E;   
+    &#x3C;!-- OUR SPECIALLIZATION END --&#x3E; 
+</code>
+</pre>
+                </section>
+                
+				<!--Features-->                 
+                <section id="Features">
+                    <div class="page-header">
+                        <h4>Features</h4>
+                    </div>
+                    <p>Click this button</p>
+                    <div class="pop-inline-title">
+                   				<!-- Filter -->
+                                <button type="button" class="button-bg-none m-r15" data-toggle="modal" data-target="#Fillter">Fillter <i class="fa fa-angle-right slide-right"></i></button>
+                                <!-- MODAL -->
+                                <div id="Fillter" class="modal fade" role="dialog">
+                                    <div class="modal-dialog modal-lg">
+                                        <!-- MODAL CONTENT -->
+                                        <div class="modal-content">
+                                            <div class="modal-body">
+                                                <img src="images/4.jpg" alt="">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+
+                               <!-- Sticky Header -->
+                                <button type="button" class="button-bg-none m-r15" data-toggle="modal" data-target="#Sticky_Header">Sticky Header <i class="fa fa-angle-right slide-right"></i></button>
+                                <!-- MODAL -->
+                                <div id="Sticky_Header" class="modal fade" role="dialog">
+                                    <div class="modal-dialog modal-lg">
+                                        <!-- MODAL CONTENT -->
+                                        <div class="modal-content">
+                                            <div class="modal-body">
+                                                <img src="images/7.jpg" alt="">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                
+                                <!-- Youtube video with popup  -->
+                                <button type="button" class="button-bg-none m-r15" data-toggle="modal" data-target="#Youtube_video_with_popup">Youtube video with popup <i class="fa fa-angle-right slide-right"></i></button>
+                                <!-- MODAL -->
+                                <div id="Youtube_video_with_popup" class="modal fade" role="dialog">
+                                    <div class="modal-dialog modal-lg">
+                                        <!-- MODAL CONTENT -->
+                                        <div class="modal-content">
+                                            <div class="modal-body">
+                                                <img src="images/9.jpg" alt="">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>                               
+
+
+                                <!-- Youtube video with popup  -->
+                                <button type="button" class="button-bg-none m-r15" data-toggle="modal" data-target="#Vimeo_video_with_popup">Vimeo video with popup <i class="fa fa-angle-right slide-right"></i></button>
+                                <!-- MODAL -->
+                                <div id="Vimeo_video_with_popup" class="modal fade" role="dialog">
+                                    <div class="modal-dialog modal-lg">
+                                        <!-- MODAL CONTENT -->
+                                        <div class="modal-content">
+                                            <div class="modal-body">
+                                                <img src="images/10.jpg" alt="">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                       </div>                                          
+
+                </section> 
+
+
+                <!--colorskin-->                 
+                <section id="colorskin">
+                    <div class="page-header">
+                        <h4>Color Skin</h4>
+                    </div>
+                    <div>
+                        <img src="images/color.jpg" alt="">
+                    </div>                                            
+
+                </section> 
+                
+               
+ 				<!--Contact Form--> 
+               
+                <section id="contactform">
+                    <div class="page-header">
+                        <h4>For Contact form</h4>
+                    </div>
+                    <h4>1.You have to put smtp detail inside mail.php file for contact form to run</h4>
+                    <b><img src="images/contact-form.jpg"></b>
+                    <br>
+                    <br>
+                    <br>
+                    <h4>2.You will also need to make some changes inside the custom.js file</h4>
+                    <b><img src="images/contact-form-2.jpg"></b>
+                    <br>
+                    <br>            
+
+                </section>
+
+                <!--Contact us page map-->
+                
+                
+                  
+                
+
+				<!-- Owl Carousel Edit Option--> 
+				<section id="slider-edit">
+                    <div class="page-header">
+                        <h4>Owl Carousel Edit Option</h4>
+                    </div>
+					<p>File path: js/custome.js</p>
+					
+<pre class="line-numbers">
+<code class="language-css">
+    //________home_client_carouse function by = owl.carousel.js ________//&#x9;
+
+    &#x9;function home_client_carousel(){
+    &#x9;jQuery(&#x27;.home-client-carousel&#x27;).owlCarousel({
+    &#x9;&#x9;loop:true,
+    &#x9;&#x9;margin:10,
+    &#x9;&#x9;nav:true,
+    &#x9;&#x9;dots: false,
+    &#x9;&#x9;navText: [&#x27;&#x3C;i class=&#x22;fa fa-angle-left&#x22;&#x3E;&#x3C;/i&#x3E;&#x27;, &#x27;&#x3C;i class=&#x22;fa fa-angle-right&#x22;&#x3E;&#x3C;/i&#x3E;&#x27;],
+    &#x9;&#x9;responsive:{
+    &#x9;&#x9;&#x9;0:{
+    &#x9;&#x9;&#x9;&#x9;items:2
+    &#x9;&#x9;&#x9;},
+    &#x9;&#x9;&#x9;480:{
+    &#x9;&#x9;&#x9;&#x9;items:3
+    &#x9;&#x9;&#x9;},&#x9;&#x9;&#x9;
+    &#x9;&#x9;&#x9;767:{
+    &#x9;&#x9;&#x9;&#x9;items:4
+    &#x9;&#x9;&#x9;},
+    &#x9;&#x9;&#x9;1000:{
+    &#x9;&#x9;&#x9;&#x9;items:5
+    &#x9;&#x9;&#x9;}
+    &#x9;&#x9;}
+    &#x9;});
+    &#x9;}&#x9;
+</code>
+</pre>
+                    <p><strong>More Info please browser the link: <a href="https://owlcarousel2.github.io/OwlCarousel2/docs/api-options.html" target="_blank">Owl Carousel Docs Options</a></strong></p>
+                </section>
+
+
+                
+				 
+                <!-- How to edit/off Preloader-->  
+				<section id="preloader-hide">
+                    <div class="page-header">
+                        <h4>How to edit/off Preloader</h4>
+                    </div>
+                    <p>Please remove or comment the below code file path: js/custome.js</p>
+<pre class="line-numbers">
+<code class="language-css">
+    //________PAGE LOADER________// &#x9;
+
+    function page_loader() {
+    &#x9;&#x9;jQuery(&#x27;.loading-area&#x27;).fadeOut(1000)
+    };
+</code>
+</pre>
+
+<p>Also, please remove or comment the below code all HTML files</p>
+<pre class="line-numbers">
+<code class="language-css">
+    &#x3C;!-- LOADING AREA START ===== --&#x3E;
+    &#x3C;div class=&#x22;loading-area&#x22;&#x3E;
+        &#x3C;div class=&#x22;loading-box&#x22;&#x3E;&#x3C;/div&#x3E;
+        &#x3C;div class=&#x22;loading-pic&#x22;&#x3E;
+            &#x3C;div class=&#x22;cssload-loader&#x22;&#x3E;Loading&#x3C;/div&#x3E;
+        &#x3C;/div&#x3E;
+    &#x3C;/div&#x3E;
+    &#x3C;!-- LOADING AREA  END ====== --&#x3E;
+</code>
+</pre>
+                </section>
+
+                <!-- Credits-->				 
+                <section id="credits">
+                    <div class="page-header">
+                        <h4>Credits</h4>
+                    </div>
+                    <p><strong>Note:</strong> All <strong>images</strong> are used for <strong>preview</strong> purpose only and <strong>not included</strong> in the <strong>final purchase</strong> files.</p>
+                    <p> <strong>Images from:</strong><br />
+                   	    <a target="_blank" href="https://www.shutterstock.com/image-photo/young-couple-professional-cleaners-cleaning-office-232258291">https://www.shutterstock.com</a> &nbsp; ——— &nbsp;
+                        <a target="_blank" href="https://www.freepik.com/">https://www.freepik.com/</a> &nbsp; ——— &nbsp;
+                        <a target="_blank" href="https://pixabay.com/">https://pixabay.com/</a>&nbsp; ——— &nbsp;
+                        <a target="_blank" href="https://unsplash.com/">https://unsplash.com/</a>
+                    </p>
+                    <p> 
+						<strong>Google Fonts:</strong><br/>
+                        <a href="https://fonts.google.com/specimen/Poppins?query=poppins" target="_blank">Poppins</a><br>
+                        <a href="https://fonts.google.com/specimen/Roboto?query=roboto" target="_blank">Roboto</a><br>
+					</p>
+                    <p>
+						<strong>IconFont</strong><br>
+						<a href="https://flaticon.com/" target="_blank">FlatIcon</a>
+					</p>
+                </section>
+
+                <section id="supports" class="text-center">
+                    <p> If you have any questions, please use our profile contact form on Envato ( <a target="_blank" href="https://themeforest.net/user/7xtheme">https://themeforest.net/user/7xtheme</a> ).</p>
+                    <p>This documentation is 2023</p>
+                    <p>Thank you for purchasing this HTML template.</p>
+                    <p><strong>If you like this template, Please support us by rating this template with 5 stars </strong> 
+                    <span><i class="fa fa-star" style="color:#ff7c0c"></i><i class="fa fa-star" style="color:#ff7c0c"></i><i class="fa fa-star" style="color:#ff7c0c"></i><i class="fa fa-star" style="color:#ff7c0c"></i><i class="fa fa-star" style="color:#ff7c0c"></i></span> </p>
+                    <p>We hope you found this document helpful. Thank you!</p>
+                </section>   
+                
+               
+            </article>
+            <!-- END Main content --> 
+        </main>
+
+        <!-- Footer -->
+        <footer class="site-footer text-center">
+            <div class="container-fluid"> <a id="scroll-up" href="#"><i class="fa fa-angle-up"></i></a>
+
+                <p>Copyright &copy; 2023. All right reserved</p>
+
+            </div>
+        </footer>
+        <!-- END Footer -->
+		
+		
+		<!-- Scripts -->
+        <script src="js/jQuery.js"></script>
+        <script src="js/bootstrap.js"></script>
+        <script src="js/custom.js"></script>
+
+    </body>
+</html>
